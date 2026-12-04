@@ -1,0 +1,1 @@
+var e={px:0,py:0,pointer:!1,seen:!1,rects:[0,1,2,3,4].map(()=>({x0:0,y0:0,x1:0,y1:0})),circles:[0,1,2,3,4].map(()=>({x:0,y:0,r:0})),feet:[0,1,2,3,4].map(()=>({x:0,y:0})),placed:!1,lens:{x:-400,y:-400,r:120},k:1,tapped:-1,opened:-1};export{e as t};

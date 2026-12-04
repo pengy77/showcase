@@ -1,0 +1,1 @@
+var e={s:0,on:!1,glow:0,labels:[],ready:!1};export{e as t};

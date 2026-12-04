@@ -1,0 +1,1 @@
+import{R as e,bt as t}from"./three-BlI7gxvR.js";var n=[null,null,null,null,null],r=[null,null,null,null,null],i=[null,null,null,null,null],a={on:!1,pos:new t(0,3,12),at:new t(0,.6,0),fov:30,lag:.5,ox:0,oy:0},o={on:!1,bg:new e(`#E6E3DE`),floor:new e(`#E6E3DE`),floorK:1,fogNear:15,fogFar:44,key:2.35,hemi:.45,env:.72,ao:1};export{n as a,o as i,r as n,i as r,a as t};
